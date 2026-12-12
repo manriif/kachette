@@ -1,0 +1,16 @@
+public final class kachette/pressure/MemoryPressure : java/lang/Enum {
+	public static final field Background Lkachette/pressure/MemoryPressure;
+	public static final field Critical Lkachette/pressure/MemoryPressure;
+	public static final field Moderate Lkachette/pressure/MemoryPressure;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lkachette/pressure/MemoryPressure;
+	public static fun values ()[Lkachette/pressure/MemoryPressure;
+}
+
+public final class kachette/pressure/MemoryPressureKt {
+	public static final fun backOffOnMemoryPressure-9VgGkz4 (Lkachette/BoundedMemoryCache;DDDJ)Lkachette/BoundedMemoryCache;
+	public static synthetic fun backOffOnMemoryPressure-9VgGkz4$default (Lkachette/BoundedMemoryCache;DDDJILjava/lang/Object;)Lkachette/BoundedMemoryCache;
+	public static final fun clearOnMemoryPressure (Lkachette/MemoryCache;Lkachette/pressure/MemoryPressure;)Lkachette/MemoryCache;
+	public static synthetic fun clearOnMemoryPressure$default (Lkachette/MemoryCache;Lkachette/pressure/MemoryPressure;ILjava/lang/Object;)Lkachette/MemoryCache;
+}
+

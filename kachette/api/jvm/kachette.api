@@ -1,0 +1,174 @@
+public abstract interface class kachette/BoundedMemoryCache : kachette/MemoryCache {
+	public abstract fun backOff-HG0u8IE (DJ)V
+	public static synthetic fun backOff-HG0u8IE$default (Lkachette/BoundedMemoryCache;DJILjava/lang/Object;)V
+	public abstract fun getCapacity ()J
+	public abstract fun getLimit ()J
+	public abstract fun getWeight ()J
+}
+
+public final class kachette/BoundedMemoryCache$DefaultImpls {
+	public static synthetic fun backOff-HG0u8IE$default (Lkachette/BoundedMemoryCache;DJILjava/lang/Object;)V
+	public static fun removeExpired-UwyO8pc (Lkachette/BoundedMemoryCache;)J
+}
+
+public final class kachette/ExpiringMemoryCache : kachette/MemoryCache {
+	public synthetic fun <init> (JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+
+public final class kachette/FifoMemoryCache : kachette/BoundedMemoryCache {
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun backOff-HG0u8IE (DJ)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getCapacity ()J
+	public fun getLimit ()J
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun getWeight ()J
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+
+public final class kachette/LfuMemoryCache : kachette/BoundedMemoryCache {
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun backOff-HG0u8IE (DJ)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getCapacity ()J
+	public fun getLimit ()J
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun getWeight ()J
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+
+public final class kachette/LifoMemoryCache : kachette/BoundedMemoryCache {
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun backOff-HG0u8IE (DJ)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getCapacity ()J
+	public fun getLimit ()J
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun getWeight ()J
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+
+public final class kachette/LruMemoryCache : kachette/BoundedMemoryCache {
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun backOff-HG0u8IE (DJ)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getCapacity ()J
+	public fun getLimit ()J
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun getWeight ()J
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+
+public abstract interface class kachette/MemoryCache : java/lang/AutoCloseable {
+	public abstract fun clear ()V
+	public abstract fun close ()V
+	public abstract fun containsKey (Ljava/lang/Object;)Z
+	public abstract fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public abstract fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public abstract fun getSize ()I
+	public abstract fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public abstract fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public abstract fun toMap ()Ljava/util/Map;
+}
+
+public final class kachette/MemoryCache$DefaultImpls {
+	public static fun removeExpired-UwyO8pc (Lkachette/MemoryCache;)J
+}
+
+public final class kachette/MemoryCacheKt {
+	public static final fun contains (Lkachette/MemoryCache;Ljava/lang/Object;)Z
+	public static final fun set (Lkachette/MemoryCache;Ljava/lang/Object;Ljava/lang/Object;)V
+}
+
+public final class kachette/MruMemoryCache : kachette/BoundedMemoryCache {
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun backOff-HG0u8IE (DJ)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getCapacity ()J
+	public fun getLimit ()J
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun getWeight ()J
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+
+public final class kachette/ReleaseCause : java/lang/Enum {
+	public static final field Evicted Lkachette/ReleaseCause;
+	public static final field Expired Lkachette/ReleaseCause;
+	public static final field Removed Lkachette/ReleaseCause;
+	public static final field Replaced Lkachette/ReleaseCause;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lkachette/ReleaseCause;
+	public static fun values ()[Lkachette/ReleaseCause;
+}
+
+public final class kachette/SieveMemoryCache : kachette/BoundedMemoryCache {
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (JLkotlin/jvm/functions/Function2;JJLkotlin/time/TimeSource;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun backOff-HG0u8IE (DJ)V
+	public fun clear ()V
+	public fun close ()V
+	public fun containsKey (Ljava/lang/Object;)Z
+	public fun get (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun getCapacity ()J
+	public fun getLimit ()J
+	public fun getOrPut (Ljava/lang/Object;Lkotlin/jvm/functions/Function0;)Ljava/lang/Object;
+	public fun getSize ()I
+	public fun getWeight ()J
+	public fun put (Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+	public fun remove (Ljava/lang/Object;)Ljava/lang/Object;
+	public fun removeExpired-UwyO8pc ()J
+	public fun toMap ()Ljava/util/Map;
+}
+

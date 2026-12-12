@@ -1,0 +1,22 @@
+// Klib ABI Dump
+// Targets: [androidNativeArm32, androidNativeArm64, androidNativeX64, androidNativeX86, iosArm64, iosSimulatorArm64, iosX64, js, linuxArm64, linuxX64, macosArm64, mingwX64, tvosArm64, tvosSimulatorArm64, wasmJs, wasmWasi, watchosArm64, watchosDeviceArm64, watchosSimulatorArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.manriif.kachette:kachette-pressure>
+final enum class kachette.pressure/MemoryPressure : kotlin/Enum<kachette.pressure/MemoryPressure> { // kachette.pressure/MemoryPressure|null[0]
+    enum entry Background // kachette.pressure/MemoryPressure.Background|null[0]
+    enum entry Critical // kachette.pressure/MemoryPressure.Critical|null[0]
+    enum entry Moderate // kachette.pressure/MemoryPressure.Moderate|null[0]
+
+    final val entries // kachette.pressure/MemoryPressure.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<kachette.pressure/MemoryPressure> // kachette.pressure/MemoryPressure.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): kachette.pressure/MemoryPressure // kachette.pressure/MemoryPressure.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<kachette.pressure/MemoryPressure> // kachette.pressure/MemoryPressure.values|values#static(){}[0]
+}
+
+final fun <#A: kachette/BoundedMemoryCache<*, *>> (#A).kachette.pressure/backOffOnMemoryPressure(kotlin/Double = ..., kotlin/Double = ..., kotlin/Double = ..., kotlin.time/Duration = ...): #A // kachette.pressure/backOffOnMemoryPressure|backOffOnMemoryPressure@0:0(kotlin.Double;kotlin.Double;kotlin.Double;kotlin.time.Duration){0§<kachette.BoundedMemoryCache<*,*>>}[0]
+final fun <#A: kachette/MemoryCache<*, *>> (#A).kachette.pressure/clearOnMemoryPressure(kachette.pressure/MemoryPressure = ...): #A // kachette.pressure/clearOnMemoryPressure|clearOnMemoryPressure@0:0(kachette.pressure.MemoryPressure){0§<kachette.MemoryCache<*,*>>}[0]

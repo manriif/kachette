@@ -1,0 +1,210 @@
+// Klib ABI Dump
+// Targets: [androidNativeArm32, androidNativeArm64, androidNativeX64, androidNativeX86, iosArm64, iosSimulatorArm64, iosX64, js, linuxArm64, linuxX64, macosArm64, mingwX64, tvosArm64, tvosSimulatorArm64, wasmJs, wasmWasi, watchosArm64, watchosDeviceArm64, watchosSimulatorArm64]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <io.github.manriif.kachette:kachette>
+final enum class kachette/ReleaseCause : kotlin/Enum<kachette/ReleaseCause> { // kachette/ReleaseCause|null[0]
+    enum entry Evicted // kachette/ReleaseCause.Evicted|null[0]
+    enum entry Expired // kachette/ReleaseCause.Expired|null[0]
+    enum entry Removed // kachette/ReleaseCause.Removed|null[0]
+    enum entry Replaced // kachette/ReleaseCause.Replaced|null[0]
+
+    final val entries // kachette/ReleaseCause.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<kachette/ReleaseCause> // kachette/ReleaseCause.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): kachette/ReleaseCause // kachette/ReleaseCause.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<kachette/ReleaseCause> // kachette/ReleaseCause.values|values#static(){}[0]
+}
+
+abstract interface <#A: kotlin/Any, #B: kotlin/Any> kachette/BoundedMemoryCache : kachette/MemoryCache<#A, #B> { // kachette/BoundedMemoryCache|null[0]
+    abstract val capacity // kachette/BoundedMemoryCache.capacity|{}capacity[0]
+        abstract fun <get-capacity>(): kotlin/Long // kachette/BoundedMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    abstract val limit // kachette/BoundedMemoryCache.limit|{}limit[0]
+        abstract fun <get-limit>(): kotlin/Long // kachette/BoundedMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    abstract val weight // kachette/BoundedMemoryCache.weight|{}weight[0]
+        abstract fun <get-weight>(): kotlin/Long // kachette/BoundedMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    abstract fun backOff(kotlin/Double, kotlin.time/Duration = ...) // kachette/BoundedMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+}
+
+abstract interface <#A: kotlin/Any, #B: kotlin/Any> kachette/MemoryCache : kotlin/AutoCloseable { // kachette/MemoryCache|null[0]
+    abstract val size // kachette/MemoryCache.size|{}size[0]
+        abstract fun <get-size>(): kotlin/Int // kachette/MemoryCache.size.<get-size>|<get-size>(){}[0]
+
+    abstract fun clear() // kachette/MemoryCache.clear|clear(){}[0]
+    abstract fun close() // kachette/MemoryCache.close|close(){}[0]
+    abstract fun containsKey(#A): kotlin/Boolean // kachette/MemoryCache.containsKey|containsKey(1:0){}[0]
+    abstract fun get(#A): #B? // kachette/MemoryCache.get|get(1:0){}[0]
+    abstract fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/MemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    abstract fun put(#A, #B): #B? // kachette/MemoryCache.put|put(1:0;1:1){}[0]
+    abstract fun remove(#A): #B? // kachette/MemoryCache.remove|remove(1:0){}[0]
+    abstract fun toMap(): kotlin.collections/Map<#A, #B> // kachette/MemoryCache.toMap|toMap(){}[0]
+    open fun removeExpired(): kotlin.time/Duration // kachette/MemoryCache.removeExpired|removeExpired(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/ExpiringMemoryCache : kachette/MemoryCache<#A, #B> { // kachette/ExpiringMemoryCache|null[0]
+    constructor <init>(kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/ExpiringMemoryCache.<init>|<init>(kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val size // kachette/ExpiringMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/ExpiringMemoryCache.size.<get-size>|<get-size>(){}[0]
+
+    final fun clear() // kachette/ExpiringMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/ExpiringMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/ExpiringMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/ExpiringMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/ExpiringMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/ExpiringMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/ExpiringMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/ExpiringMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/ExpiringMemoryCache.toMap|toMap(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/FifoMemoryCache : kachette/BoundedMemoryCache<#A, #B> { // kachette/FifoMemoryCache|null[0]
+    constructor <init>(kotlin/Long, kotlin/Function2<#A, #B, kotlin/Int> = ..., kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/FifoMemoryCache.<init>|<init>(kotlin.Long;kotlin.Function2<1:0,1:1,kotlin.Int>;kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val capacity // kachette/FifoMemoryCache.capacity|{}capacity[0]
+        final fun <get-capacity>(): kotlin/Long // kachette/FifoMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    final val limit // kachette/FifoMemoryCache.limit|{}limit[0]
+        final fun <get-limit>(): kotlin/Long // kachette/FifoMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    final val size // kachette/FifoMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/FifoMemoryCache.size.<get-size>|<get-size>(){}[0]
+    final val weight // kachette/FifoMemoryCache.weight|{}weight[0]
+        final fun <get-weight>(): kotlin/Long // kachette/FifoMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    final fun backOff(kotlin/Double, kotlin.time/Duration) // kachette/FifoMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+    final fun clear() // kachette/FifoMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/FifoMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/FifoMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/FifoMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/FifoMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/FifoMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/FifoMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/FifoMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/FifoMemoryCache.toMap|toMap(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/LfuMemoryCache : kachette/BoundedMemoryCache<#A, #B> { // kachette/LfuMemoryCache|null[0]
+    constructor <init>(kotlin/Long, kotlin/Function2<#A, #B, kotlin/Int> = ..., kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/LfuMemoryCache.<init>|<init>(kotlin.Long;kotlin.Function2<1:0,1:1,kotlin.Int>;kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val capacity // kachette/LfuMemoryCache.capacity|{}capacity[0]
+        final fun <get-capacity>(): kotlin/Long // kachette/LfuMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    final val limit // kachette/LfuMemoryCache.limit|{}limit[0]
+        final fun <get-limit>(): kotlin/Long // kachette/LfuMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    final val size // kachette/LfuMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/LfuMemoryCache.size.<get-size>|<get-size>(){}[0]
+    final val weight // kachette/LfuMemoryCache.weight|{}weight[0]
+        final fun <get-weight>(): kotlin/Long // kachette/LfuMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    final fun backOff(kotlin/Double, kotlin.time/Duration) // kachette/LfuMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+    final fun clear() // kachette/LfuMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/LfuMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/LfuMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/LfuMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/LfuMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/LfuMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/LfuMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/LfuMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/LfuMemoryCache.toMap|toMap(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/LifoMemoryCache : kachette/BoundedMemoryCache<#A, #B> { // kachette/LifoMemoryCache|null[0]
+    constructor <init>(kotlin/Long, kotlin/Function2<#A, #B, kotlin/Int> = ..., kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/LifoMemoryCache.<init>|<init>(kotlin.Long;kotlin.Function2<1:0,1:1,kotlin.Int>;kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val capacity // kachette/LifoMemoryCache.capacity|{}capacity[0]
+        final fun <get-capacity>(): kotlin/Long // kachette/LifoMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    final val limit // kachette/LifoMemoryCache.limit|{}limit[0]
+        final fun <get-limit>(): kotlin/Long // kachette/LifoMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    final val size // kachette/LifoMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/LifoMemoryCache.size.<get-size>|<get-size>(){}[0]
+    final val weight // kachette/LifoMemoryCache.weight|{}weight[0]
+        final fun <get-weight>(): kotlin/Long // kachette/LifoMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    final fun backOff(kotlin/Double, kotlin.time/Duration) // kachette/LifoMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+    final fun clear() // kachette/LifoMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/LifoMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/LifoMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/LifoMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/LifoMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/LifoMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/LifoMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/LifoMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/LifoMemoryCache.toMap|toMap(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/LruMemoryCache : kachette/BoundedMemoryCache<#A, #B> { // kachette/LruMemoryCache|null[0]
+    constructor <init>(kotlin/Long, kotlin/Function2<#A, #B, kotlin/Int> = ..., kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/LruMemoryCache.<init>|<init>(kotlin.Long;kotlin.Function2<1:0,1:1,kotlin.Int>;kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val capacity // kachette/LruMemoryCache.capacity|{}capacity[0]
+        final fun <get-capacity>(): kotlin/Long // kachette/LruMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    final val limit // kachette/LruMemoryCache.limit|{}limit[0]
+        final fun <get-limit>(): kotlin/Long // kachette/LruMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    final val size // kachette/LruMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/LruMemoryCache.size.<get-size>|<get-size>(){}[0]
+    final val weight // kachette/LruMemoryCache.weight|{}weight[0]
+        final fun <get-weight>(): kotlin/Long // kachette/LruMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    final fun backOff(kotlin/Double, kotlin.time/Duration) // kachette/LruMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+    final fun clear() // kachette/LruMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/LruMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/LruMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/LruMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/LruMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/LruMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/LruMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/LruMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/LruMemoryCache.toMap|toMap(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/MruMemoryCache : kachette/BoundedMemoryCache<#A, #B> { // kachette/MruMemoryCache|null[0]
+    constructor <init>(kotlin/Long, kotlin/Function2<#A, #B, kotlin/Int> = ..., kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/MruMemoryCache.<init>|<init>(kotlin.Long;kotlin.Function2<1:0,1:1,kotlin.Int>;kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val capacity // kachette/MruMemoryCache.capacity|{}capacity[0]
+        final fun <get-capacity>(): kotlin/Long // kachette/MruMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    final val limit // kachette/MruMemoryCache.limit|{}limit[0]
+        final fun <get-limit>(): kotlin/Long // kachette/MruMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    final val size // kachette/MruMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/MruMemoryCache.size.<get-size>|<get-size>(){}[0]
+    final val weight // kachette/MruMemoryCache.weight|{}weight[0]
+        final fun <get-weight>(): kotlin/Long // kachette/MruMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    final fun backOff(kotlin/Double, kotlin.time/Duration) // kachette/MruMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+    final fun clear() // kachette/MruMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/MruMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/MruMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/MruMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/MruMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/MruMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/MruMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/MruMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/MruMemoryCache.toMap|toMap(){}[0]
+}
+
+final class <#A: kotlin/Any, #B: kotlin/Any> kachette/SieveMemoryCache : kachette/BoundedMemoryCache<#A, #B> { // kachette/SieveMemoryCache|null[0]
+    constructor <init>(kotlin/Long, kotlin/Function2<#A, #B, kotlin/Int> = ..., kotlin.time/Duration = ..., kotlin.time/Duration = ..., kotlin.time/TimeSource = ..., kotlin/Function3<#A, #B, kachette/ReleaseCause, kotlin/Unit>? = ...) // kachette/SieveMemoryCache.<init>|<init>(kotlin.Long;kotlin.Function2<1:0,1:1,kotlin.Int>;kotlin.time.Duration;kotlin.time.Duration;kotlin.time.TimeSource;kotlin.Function3<1:0,1:1,kachette.ReleaseCause,kotlin.Unit>?){}[0]
+
+    final val capacity // kachette/SieveMemoryCache.capacity|{}capacity[0]
+        final fun <get-capacity>(): kotlin/Long // kachette/SieveMemoryCache.capacity.<get-capacity>|<get-capacity>(){}[0]
+    final val limit // kachette/SieveMemoryCache.limit|{}limit[0]
+        final fun <get-limit>(): kotlin/Long // kachette/SieveMemoryCache.limit.<get-limit>|<get-limit>(){}[0]
+    final val size // kachette/SieveMemoryCache.size|{}size[0]
+        final fun <get-size>(): kotlin/Int // kachette/SieveMemoryCache.size.<get-size>|<get-size>(){}[0]
+    final val weight // kachette/SieveMemoryCache.weight|{}weight[0]
+        final fun <get-weight>(): kotlin/Long // kachette/SieveMemoryCache.weight.<get-weight>|<get-weight>(){}[0]
+
+    final fun backOff(kotlin/Double, kotlin.time/Duration) // kachette/SieveMemoryCache.backOff|backOff(kotlin.Double;kotlin.time.Duration){}[0]
+    final fun clear() // kachette/SieveMemoryCache.clear|clear(){}[0]
+    final fun close() // kachette/SieveMemoryCache.close|close(){}[0]
+    final fun containsKey(#A): kotlin/Boolean // kachette/SieveMemoryCache.containsKey|containsKey(1:0){}[0]
+    final fun get(#A): #B? // kachette/SieveMemoryCache.get|get(1:0){}[0]
+    final fun getOrPut(#A, kotlin/Function0<#B>): #B // kachette/SieveMemoryCache.getOrPut|getOrPut(1:0;kotlin.Function0<1:1>){}[0]
+    final fun put(#A, #B): #B? // kachette/SieveMemoryCache.put|put(1:0;1:1){}[0]
+    final fun remove(#A): #B? // kachette/SieveMemoryCache.remove|remove(1:0){}[0]
+    final fun removeExpired(): kotlin.time/Duration // kachette/SieveMemoryCache.removeExpired|removeExpired(){}[0]
+    final fun toMap(): kotlin.collections/Map<#A, #B> // kachette/SieveMemoryCache.toMap|toMap(){}[0]
+}
+
+final fun <#A: kotlin/Any, #B: kotlin/Any> (kachette/MemoryCache<#A, #B>).kachette/set(#A, #B) // kachette/set|set@kachette.MemoryCache<0:0,0:1>(0:0;0:1){0§<kotlin.Any>;1§<kotlin.Any>}[0]
+final fun <#A: kotlin/Any> (kachette/MemoryCache<#A, *>).kachette/contains(#A): kotlin/Boolean // kachette/contains|contains@kachette.MemoryCache<0:0,*>(0:0){0§<kotlin.Any>}[0]
