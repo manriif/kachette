@@ -1,0 +1,310 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>kachette</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../index.html" tabindex="1">
+                    Kachette
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">0.0.1
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector common-like" data-active="" aria-pressed="true" data-filter=":kachette/commonMain">common</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option common-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":kachette/commonMain" data-filter=":kachette/commonMain">
+                                <span class="checkbox--icon"></span>
+                                common
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    Kachette
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="package" id="content" pageids="Kachette::kachette////PointingToDeclaration//-182407706">
+  <div class="breadcrumbs"><a href="../index.html">Kachette</a><span class="delimiter">/</span><span class="current">kachette</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span><span>Package-level</span></span> <span><span>declarations</span></span></h1>
+    <div class="platform-hinted UnderCoverText" data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><p class="paragraph">The <code class="lang-kotlin">MemoryCache</code> interface, its implementations for each eviction strategy, and the causes for which a cache releases a value.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="TYPE">Types</button><button class="section-tab" data-togglable="FUNCTION,EXTENSION_FUNCTION">Functions</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="1382272121%2FClasslikes%2F-182407706" anchor-label="BoundedMemoryCache" id="1382272121%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-bounded-memory-cache/index.html"><span>Bounded</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1382272121%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-bounded-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-bounded-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-memory-cache/index.html">MemoryCache</a><span class="token operator">&lt;</span><a href="-bounded-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-bounded-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-memory-cache/index.html">MemoryCache</a> that evicts entries to stay within a capacity.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="865204768%2FClasslikes%2F-182407706" anchor-label="ExpiringMemoryCache" id="865204768%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-expiring-memory-cache/index.html"><span>Expiring</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="865204768%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-expiring-memory-cache/index.html">ExpiringMemoryCache</a><span class="token operator">&lt;</span><a href="-expiring-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-expiring-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-memory-cache/index.html">MemoryCache</a><span class="token operator">&lt;</span><a href="-expiring-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-expiring-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-memory-cache/index.html">MemoryCache</a> without capacity, whose entries leave when they expire or are removed.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-773524784%2FClasslikes%2F-182407706" anchor-label="FifoMemoryCache" id="-773524784%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-fifo-memory-cache/index.html"><span>Fifo</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-773524784%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-fifo-memory-cache/index.html">FifoMemoryCache</a><span class="token operator">&lt;</span><a href="-fifo-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-fifo-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-fifo-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-fifo-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a> that evicts the entry that arrived the longest ago: first in, first out.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="350449431%2FClasslikes%2F-182407706" anchor-label="LfuMemoryCache" id="350449431%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lfu-memory-cache/index.html"><span>Lfu</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="350449431%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-lfu-memory-cache/index.html">LfuMemoryCache</a><span class="token operator">&lt;</span><a href="-lfu-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-lfu-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-lfu-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-lfu-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a> that evicts the entry used the fewest times, and among those the one used the longest ago: least frequently used.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-593979382%2FClasslikes%2F-182407706" anchor-label="LifoMemoryCache" id="-593979382%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lifo-memory-cache/index.html"><span>Lifo</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-593979382%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-lifo-memory-cache/index.html">LifoMemoryCache</a><span class="token operator">&lt;</span><a href="-lifo-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-lifo-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-lifo-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-lifo-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a> that evicts the entry that arrived last, before the one being written: last in, first out.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1530739061%2FClasslikes%2F-182407706" anchor-label="LruMemoryCache" id="-1530739061%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-lru-memory-cache/index.html"><span>Lru</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1530739061%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-lru-memory-cache/index.html">LruMemoryCache</a><span class="token operator">&lt;</span><a href="-lru-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-lru-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-lru-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-lru-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a> that evicts the entry used the longest ago: least recently used.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="80308708%2FClasslikes%2F-182407706" anchor-label="MemoryCache" id="80308708%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-memory-cache/index.html"><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="80308708%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">interface </span><a href="-memory-cache/index.html">MemoryCache</a><span class="token operator">&lt;</span><a href="-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-auto-closeable/index.html">AutoCloseable</a></div><div class="brief "><p class="paragraph">A cache that keeps values in memory, each under a key.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1841544652%2FClasslikes%2F-182407706" anchor-label="MruMemoryCache" id="1841544652%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-mru-memory-cache/index.html"><span>Mru</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1841544652%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-mru-memory-cache/index.html">MruMemoryCache</a><span class="token operator">&lt;</span><a href="-mru-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-mru-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-mru-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-mru-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a> that evicts the entry used last, before the one being written: most recently used.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1048723131%2FClasslikes%2F-182407706" anchor-label="ReleaseCause" id="1048723131%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-release-cause/index.html"><span>Release</span><wbr><span><span>Cause</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1048723131%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">enum class </span><a href="-release-cause/index.html">ReleaseCause</a> : <a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="-release-cause/index.html">ReleaseCause</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">Why a cache released a value.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1483804698%2FClasslikes%2F-182407706" anchor-label="SieveMemoryCache" id="1483804698%2FClasslikes%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-sieve-memory-cache/index.html"><span>Sieve</span><wbr><span>Memory</span><wbr><span><span>Cache</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1483804698%2FClasslikes%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">class </span><a href="-sieve-memory-cache/index.html">SieveMemoryCache</a><span class="token operator">&lt;</span><a href="-sieve-memory-cache/index.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="-sieve-memory-cache/index.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt;</span> : <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a><span class="token operator">&lt;</span><a href="-sieve-memory-cache/index.html">K</a><span class="token punctuation">, </span><a href="-sieve-memory-cache/index.html">V</a><span class="token operator">&gt; </span></div><div class="brief "><p class="paragraph">A <a href="-bounded-memory-cache/index.html">BoundedMemoryCache</a> that evicts with SIEVE, from the paper "SIEVE is Simpler than LRU" (NSDI 2024). It keeps the entries that were read lately, as LRU does, and often more of them.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="EXTENSION_FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1628483759%2FFunctions%2F-182407706" anchor-label="contains" id="1628483759%2FFunctions%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="contains.html"><span><span>contains</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1628483759%2FFunctions%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">operator </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="contains.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt; </span><a href="-memory-cache/index.html">MemoryCache</a><span class="token operator">&lt;</span><a href="contains.html">K</a><span class="token punctuation">, </span><span class="token operator">*</span><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="contains.html"><span class="token function">contains</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">key<span class="token operator">: </span><a href="contains.html">K</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Tells whether the cache holds a value for <a href="contains.html">key</a>, as <a href="-memory-cache/contains-key.html">MemoryCache.containsKey</a> does, so that <code class="lang-kotlin">key in cache</code> works.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1355261563%2FFunctions%2F-182407706" anchor-label="set" id="1355261563%2FFunctions%2F-182407706" data-filterable-set=":kachette/commonMain"></a>
+          <div class="table-row table-row_content" data-filterable-current=":kachette/commonMain" data-filterable-set=":kachette/commonMain">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="set.html"><span><span>set</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1355261563%2FFunctions%2F-182407706"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":kachette/commonMain"><div class="symbol monospace"><span class="token keyword">operator </span><span class="token keyword">fun </span><span class="token operator">&lt;</span><a href="set.html">K</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token punctuation">, </span><a href="set.html">V</a><span class="token operator"> : </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-any/index.html">Any</a><span class="token operator">&gt; </span><a href="-memory-cache/index.html">MemoryCache</a><span class="token operator">&lt;</span><a href="set.html">K</a><span class="token punctuation">, </span><a href="set.html">V</a><span class="token operator">&gt;</span><span class="token punctuation">.</span><a href="set.html"><span class="token function">set</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">key<span class="token operator">: </span><a href="set.html">K</a><span class="token punctuation">, </span></span><span class="parameter ">value<span class="token operator">: </span><a href="set.html">V</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Stores <a href="set.html">value</a> under <a href="set.html">key</a>, as <a href="-memory-cache/put.html">MemoryCache.put</a> does, so that <code class="lang-kotlin">cache[key] = value</code> works.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Maanrifa Bacar Ali</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
