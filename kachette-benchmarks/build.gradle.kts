@@ -24,8 +24,7 @@ import org.jetbrains.kotlin.gradle.plugin.mpp.NativeBuildType
 import org.jetbrains.kotlin.konan.target.HostManager
 
 plugins {
-    alias(libs.plugins.kotlinx.benchmark)
-    alias(konventionsLibs.plugins.kmp)
+    alias(konventionsLibs.plugins.benchmark)
 }
 
 local {
@@ -54,7 +53,6 @@ kotlin {
         jvmMain.dependencies {
             implementation(libs.cache4k)
             implementation(libs.caffeine)
-            implementation(libs.kotlinx.benchmarkRuntime)
         }
 
         nativeMain.dependencies {
@@ -88,10 +86,6 @@ tasks.register<JavaExec>("jvmFootprint") {
 }
 
 benchmark {
-    targets {
-        register("jvm")
-    }
-
     configurations {
         named("main") {
             warmups = 3

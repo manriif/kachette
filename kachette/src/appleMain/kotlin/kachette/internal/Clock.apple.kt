@@ -20,11 +20,8 @@
  * SOFTWARE.
  */
 
-@file:OptIn(ExperimentalForeignApi::class)
-
 package kachette.internal
 
-import kotlinx.cinterop.ExperimentalForeignApi
 import platform.posix.CLOCK_MONOTONIC_RAW
 import platform.posix.clock_gettime_nsec_np
 

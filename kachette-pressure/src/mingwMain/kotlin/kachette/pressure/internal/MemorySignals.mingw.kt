@@ -19,7 +19,6 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  */
-@file:OptIn(ExperimentalForeignApi::class)
 
 package kachette.pressure.internal
 
@@ -32,6 +31,7 @@ import platform.windows.INFINITE
 import platform.windows.WAIT_OBJECT_0
 import platform.windows.WaitForSingleObject
 
+@OptIn(ExperimentalForeignApi::class)
 internal actual fun watchMemoryPressure(report: (MemoryPressure) -> Unit) {
     val lowMemory = CreateMemoryResourceNotification(LowMemoryResourceNotification) ?: return
 

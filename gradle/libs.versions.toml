@@ -9,7 +9,7 @@ android-sdk-compile = "36"
 android-sdk-min = "21"
 
 # Jvm toolchain
-jvm-toolchain = "17"
+jvm-toolchain-default = "17"
 
 # Libs
 cache4k = "0.14.0"
@@ -30,5 +30,4 @@ kotlinx-benchmark = { id = "org.jetbrains.kotlinx.benchmark", version.ref = "kot
 cache4k = { module = "io.github.reactivecircus.cache4k:cache4k", version.ref = "cache4k" }
 caffeine = { module = "com.github.ben-manes.caffeine:caffeine", version.ref = "caffeine" }
 koncurrent = { module = "io.github.manriif.koncurrent:koncurrent", version.ref = "koncurrent" }
-kotlinx-benchmarkRuntime = { module = "org.jetbrains.kotlinx:kotlinx-benchmark-runtime", version.ref = "kotlinx-benchmark" }
 lincheck = { module = "org.jetbrains.lincheck:lincheck", version.ref = "lincheck" }
