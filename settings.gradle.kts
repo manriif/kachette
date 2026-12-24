@@ -27,7 +27,7 @@ pluginManagement {
 }
 
 plugins {
-    id("io.github.manriif.konventions") version "0.0.10"
+    id("io.github.manriif.konventions") version "0.0.11"
 }
 
 rootProject.name = "kachette-project"
