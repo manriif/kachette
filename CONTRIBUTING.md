@@ -28,10 +28,11 @@ The build needs:
 - **A JDK**, 17 or later, to run Gradle. Gradle downloads the JDK of the toolchain when the
   machine lacks it.
 - **The Android SDK.** Set `sdk.dir` in `local.properties`, or `ANDROID_HOME`.
-- **macOS**, for the Apple targets. On Linux and Windows the build skips them.
-- **Chrome**, for the JS and Wasm tests in a browser.
+- **macOS**, for the Apple targets and the tests in WebKit. On Linux and Windows the build skips
+  them.
 
-Node.js, Yarn, wasmtime and the Kotlin/Native compiler are downloaded by the build.
+Node.js, Yarn, wasmtime, the Kotlin/Native compiler and the browsers of the JS and Wasm tests are
+downloaded by the build.
 
 | Goal | Command |
 |---|---|
@@ -92,10 +93,6 @@ The source sets of `kachette-pressure`:
 - A test with several threads goes to `concurrentTest`.
 - A new cache gets a subclass of each contract suite, of each stress suite, and of
   `LinearizabilityTest`.
-
-Kotlin/JS compiles the tests incrementally, and a test added to an abstract suite does not reach
-the subclasses whose file did not change. The JS tests then run without it, and pass. After such
-a change, run them with `-Pkotlin.incremental.js.ir=false`, or from a clean build.
 
 ## Public API
 

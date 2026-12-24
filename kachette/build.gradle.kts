@@ -34,10 +34,6 @@ local {
 kotlin {
     allTargets()
 
-    compilerOptions {
-        optIn.add("kotlin.concurrent.atomics.ExperimentalAtomicApi")
-    }
-
     sourceSets {
         commonMain.dependencies {
             implementation(libs.koncurrent)

@@ -41,10 +41,6 @@ kotlin {
     jvmTargets()
     val nativeTargets = nativeTargets()
 
-    compilerOptions {
-        optIn.add("kotlin.concurrent.atomics.ExperimentalAtomicApi")
-    }
-
     sourceSets {
         commonMain.dependencies {
             implementation(projects.kachette)

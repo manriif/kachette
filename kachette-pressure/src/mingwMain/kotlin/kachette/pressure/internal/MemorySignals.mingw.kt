@@ -25,13 +25,11 @@ package kachette.pressure.internal
 import kachette.pressure.MemoryPressure
 import koncurrent.sleep
 import koncurrent.thread
-import kotlinx.cinterop.ExperimentalForeignApi
 import platform.windows.CreateMemoryResourceNotification
 import platform.windows.INFINITE
 import platform.windows.WAIT_OBJECT_0
 import platform.windows.WaitForSingleObject
 
-@OptIn(ExperimentalForeignApi::class)
 internal actual fun watchMemoryPressure(report: (MemoryPressure) -> Unit) {
     val lowMemory = CreateMemoryResourceNotification(LowMemoryResourceNotification) ?: return
 
